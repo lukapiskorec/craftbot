@@ -270,3 +270,6 @@ callout_diagrams/
 
 # temp folder
 /tmp
+
+# Obsidian vault settings
+.obsidian/
